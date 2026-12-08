@@ -12,4 +12,4 @@ I enjoy the backbone of software most: backends, infrastructure as code and depl
 
 > My code lives in private repositories; these write-ups explain what I built and how it works.
 
-📫 [LinkedIn](https://www.linkedin.com/in/kennethkuipers)
+🌐 [kkuipers.com](https://kkuipers.com) · 📫 [LinkedIn](https://www.linkedin.com/in/kennethkuipers)
